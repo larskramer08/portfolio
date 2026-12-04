@@ -25,19 +25,19 @@ const IK = {
         { titel: "Pokémon Searcher",
             video: "bestanden/PokemonSearcher.mp4",
             tags: ["JavaScript", "API", "HTML/CSS"],
-            tekst: "Een zoekapplicatie waarin je de naam van een Pokémon invoert. Via de PokéAPI of de Poké-database die ik heb gecreeërd haalt de pagina de gegevens op en toont type, HP, attack en defense.",
+            tekst: "Een zoekapplicatie waarin je de naam van een Pokémon invoert. Via de PokéAPI of de Poké-database die ik heb gecreëerd haalt de pagina de gegevens op en toont type, HP, attack en defense.",
             geleerd: "werken met een externe API, data ophalen met fetch en het verwerken van JSON.",
             link: "", linkTekst: "Bekijk project" },
         { titel: "SQL eindopdrachten",
-            video: "bestanden/sqltabel.mp4",
+            video: "bestanden/SQLtabel.mp4",
             tags: ["SQL", "PHP", "HTML"],
             tekst: "Een website die klantgegevens uit een database toont in een tabel. Je kunt de data filteren op beginletter of per voertuig.",
             geleerd: "queries schrijven, data uit een database tonen met PHP en het ontwerpen van databases.",
             link: "", linkTekst: "Bekijk project" },
         { titel: "Mobile Development",
-            video: "bestanden/mobiledevelopment.mp4",
+            video: "bestanden/MobileDevelopment.mp4",
             tags: ["Mobile", "App"],
-            tekst: "Een mobiele app die de locale temperatuur weergeeft, aardbevingen in en rondom Nederland en wereldwijde aardbevingen laat zien in verschillende pagina's.",
+            tekst: "Een mobiele app die de lokale temperatuur weergeeft, aardbevingen in en rondom Nederland en wereldwijde aardbevingen laat zien in verschillende pagina's.",
             geleerd: "een mobiele app opbouwen uit schermen met navigatie en data ophalen uit API's.",
             link: "", linkTekst: "Bekijk project" },
         { titel: "Python", afbeelding: "bestanden/python.png",
@@ -47,7 +47,7 @@ const IK = {
             link: "", linkTekst: "Bekijk project" }
     ],
     contact: { tel: "+31 6 30692970", telLink: "0630692970", email: "193717@outlook.com" },
-    download: "https://github.com/larskramer08/portfolio/archive/refs/heads/main.zip"
+    download: "https://github.com/larskramer08/portfolio/archive/refs/heads/master.zip"
 };
 
 const $ = id => document.getElementById(id);
