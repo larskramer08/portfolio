@@ -4,7 +4,7 @@ const IK = {
     foto: "bestanden/larsfoto.jpg",
     tagline: "Een enthousiaste, leergierige jongen uit Heemskerk.",
     bio: [
-        "Hoi, ik ben Lars, 20 jaar oud en ik woon in Heemskerk, samen met mijn moeder, broer en twee katten.",
+        "Hoi, ik ben Lars, 20 jaar oud en ik woon in Heemskerk, samen met mijn moeder, broer en 2 katten.",
         "In mijn vrije tijd game ik veel, vooral Hypixel Skyblock in Minecraft, spreek ik met vrienden af en ga ik dagelijks naar de sportschool.",
         "Ik heb twee baantjes gehad als hulpkok bij een strandpaviljoen en een restaurant in Heemskerk. Nu ben ik actief in de logistiek van verzorgingshuizen. Kijk gerust verder om te zien wat ik nog meer doe en heb gemaakt!"
     ],
